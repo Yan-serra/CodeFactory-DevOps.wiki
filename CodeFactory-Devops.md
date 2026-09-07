@@ -14,6 +14,22 @@ GitHub
 Docker
 Jenkins
 
+## Estrutura do projeto
+
+A estrutura atual do projeto é organizada da seguinte forma:
+
+CodeFactory-DevOps/
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── index.html
+├── Dockerfile
+├── Jenkinsfile
+├── .dockerignore
+├── .gitignore
+└── README.md
 
 ## Roteiro do desenvolvimento do projeto
 
@@ -27,7 +43,7 @@ Este projeto contém  branchs diferentes para organização e separação das re
 * feature-Melhorias/testes ==> Melhorias e testes para o código do projeto.
 * feature-docker-compose ==> Configuração dos containers.
 * feature-Ci ==> Integração continua.
-* feature-Migracao-js
+* feature-Migracao-js ==> Migração da aplicação de Python para HTML, CSS e Java Scrpit.
 
 Todas as alterações são feitas por PR (Pull Requests) e são enviadas para a branch "Desenvolvimento" onde passa por uma ultima verificação por todos os integrantes e dai pode ser um Merge para a branch Main (base).
 
@@ -37,18 +53,42 @@ Durante o desenvolvimento do projeto a equipe optou por substituir a aplicação
 
 ## Docker
 
-O Docker foi utilizado para criar um ambiente padronizado para poder executar o projeto dentro dele. Sendo utilizado o container para instalar suas dependências necessárias para fazer os teste, reduzindo diferenças entre os ambientes de cada integrante.
+O Docker foi utilizado para criar um ambiente padronizado para poder executar o projeto dentro dele. Sendo utilizado o container para instalar suas dependências necessárias para fazer os teste, reduzindo diferenças entre os ambientes de cada integrante, facilitando a aplicação de forma semelhante em diferentes computadores. Está configuração Docker é feita através dos arquivos: **Dockerfile e .dockerignore**.
+
+### Executando com Docker Compose
+
+Este projeto é uma aplicação web estática (HTML, CSS e JavaScript) containerizada com Nginx.
+
+### Pré-requisitos
+- Docker
+- Docker Compose (já incluso no Docker Desktop)
+
+### Build e execução
+\`\`\`bash
+docker compose up -d --build
+\`\`\`
+
+Acesse a aplicação em: http://localhost:8080
+
+### Parar o container
+\`\`\`bash
+docker compose down
+\`\`\`
+
+### Estrutura do container
+- Imagem base: nginx:alpine
+- Serve os arquivos estáticos de `index.html` e `assets/`
+- Porta exposta: 80 (mapeada para 8080 no host)
 
 ## Integração continua (CI)
 
-Este projeto fez utilização do GitHub Actions para otimizar tarefas pós alteração no repositório.
+Este projeto fez utilização do Jenkins para automatizar etapas do processo de integração continua. o Jenkins é responsável por executar a pipelione do projeto e auxiliar na cerificação das alterações realizadas pela equipe. A configuração da pipeline é armazenada no arquivo **Jenkinsfile**, onde a configuração da integração continua também fica versionada junto com o restante do projeto
 
 ### Pipeline faz:
 
 * Download do código.
-* Configuração do python.
-* Instala as dependências.
-* executa testes.
+* Preparação do ambiente.
+* execução dos testes e verificações.
 * construção da imagem Docker
 
 ## Resumo
