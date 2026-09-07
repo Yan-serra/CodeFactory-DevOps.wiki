@@ -25,11 +25,15 @@ Este projeto contém  branchs diferentes para organização e separação das re
 * Desenvovimento ==> Integração das alterações da equipe antes de ir para a base.
 * feature-Documentação ==> Documentação do projeto.
 * feature-Melhorias/testes ==> Melhorias e testes para o código do projeto.
-* feature-Docker ==> Configuração dos containers.
+* feature-docker-compose ==> Configuração dos containers.
 * feature-Ci ==> Integração continua.
 * feature-Migracao-js
 
 Todas as alterações são feitas por PR (Pull Requests) e são enviadas para a branch "Desenvolvimento" onde passa por uma ultima verificação por todos os integrantes e dai pode ser um Merge para a branch Main (base).
+
+## Migração de tecnologia
+
+Durante o desenvolvimento do projeto a equipe optou por substituir a aplicação feita em Python por uma aplicação web em HTML, CSS e Java Script. Toda essa mudança foi feita com a criação da branch 'feature-Migracao-js'. Nesta branch foram removidos todos os arquivos removidos todos arquivos relacionados ao Python e adicionar os novos arquivos, depois de todas as alterações feitas foi realizado commit, push e Pull Request para a branch 'Desensenvolvimento' 
 
 ## Docker
 
