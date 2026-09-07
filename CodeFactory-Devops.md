@@ -2,20 +2,22 @@
 
 ## Projeto
 
-Este projeto foi desenvolvido com o intuito de demonstrar práticas e uso direto da cultura DevOps numa empresa ficticia CodeFactory Solutions. Sua proposta é mostrar a adesão da cultura DevOps e o uso de versionamentos, colaboração, containers e a integração continua pode transforma o desenvolvimento de um projeto mais organizado e confiável, desde um projeto feito por apenas uma pessoa ou varias ao mesmo tempo
+Este projeto foi desenvolvido com o intuito de demonstrar práticas e uso direto da cultura DevOps numa empresa ficticia CodeFactory Solutions. Sua proposta é mostrar a adesão da cultura DevOps e o uso de versionamentos, colaboração, containers e a integração continua pode transforma o desenvolvimento de um projeto mais organizado e confiável, desde um projeto feito por apenas uma pessoa ou varias ao mesmo tempo    . Durante o desenvolvimento  do projeto, a equipe tomou a decisão  de fazer alterações nas tecnologias utilizadas, do Python  para uma aplicação web utilizando HTML, CSS e Java Script, essa alteração foi feita mantendo a cultura DevOps através de branchs, commits, Pull Requests e revisões de todas alterações feitas , também foi decidido utilizar o Jenkins como ferramenta de integração continua no lugar do GitHub Actions. 
 
 ## Tecnologias usadas
 
-Python
+Java Script
+HTML
+CSS
 Git
 GitHub
-Pytest
 Docker
-GitHub Actions
+Jenkins
 
-## Roteiro do desenvolvimeto do projeto
 
-Este projeto contém 6 branchs diferentes para organização e separação das responsabilidades de cada integrante.
+## Roteiro do desenvolvimento do projeto
+
+Este projeto contém  branchs diferentes para organização e separação das responsabilidades de cada integrante.
 
 ### Branchs
 
@@ -25,6 +27,7 @@ Este projeto contém 6 branchs diferentes para organização e separação das r
 * feature-Melhorias/testes ==> Melhorias e testes para o código do projeto.
 * feature-Docker ==> Configuração dos containers.
 * feature-Ci ==> Integração continua.
+* feature-Migracao-js
 
 Todas as alterações são feitas por PR (Pull Requests) e são enviadas para a branch "Desenvolvimento" onde passa por uma ultima verificação por todos os integrantes e dai pode ser um Merge para a branch Main (base).
 
