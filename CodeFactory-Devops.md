@@ -42,7 +42,7 @@ Este projeto contém  branchs diferentes para organização e separação das re
 * feature-Documentação ==> Documentação do projeto.
 * feature-Melhorias/testes ==> Melhorias e testes para o código do projeto.
 * feature-docker-compose ==> Configuração dos containers.
-* feature-Ci ==> Integração continua.
+* feature-Ci-jenkins ==> Integração continua.
 * feature-Migracao-js ==> Migração da aplicação de Python para HTML, CSS e Java Scrpit.
 
 Todas as alterações são feitas por PR (Pull Requests) e são enviadas para a branch "Desenvolvimento" onde passa por uma ultima verificação por todos os integrantes e dai pode ser um Merge para a branch Main (base).
