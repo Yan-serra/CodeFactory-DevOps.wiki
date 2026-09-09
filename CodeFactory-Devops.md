@@ -17,7 +17,7 @@ Jenkins
 ## Estrutura do projeto
 
 A estrutura atual do projeto é organizada da seguinte forma:
-
+```text
 CodeFactory-DevOps/
 ├── assets/
 │   ├── css/
@@ -30,7 +30,7 @@ CodeFactory-DevOps/
 ├── .dockerignore
 ├── .gitignore
 └── README.md
-
+```
 ## Roteiro do desenvolvimento do projeto
 
 Este projeto contém  branchs diferentes para organização e separação das responsabilidades de cada integrante.
